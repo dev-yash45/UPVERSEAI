@@ -16,21 +16,6 @@ UPVERSE AI is a modern, responsive web application designed to showcase the heri
 
 ---
 
-## 🚀 Getting Started
-
-Simply open `index.html` in any modern web browser or serve via a local server:
-
-```bash
-# Using Python
-python3 -m http.server 8080
-
-# Using Node / npx
-npx serve .
-```
-
-Navigate to `http://localhost:8080` to experience UPVERSE.
-
----
 
 ## 🛠️ Built With
 
